@@ -175,9 +175,6 @@ body {
   font-family: var(--font-body);
   color: var(--color-text-primary);
   background: var(--color-bg);
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
 }
 
 /* ------------------------------- */
@@ -1163,6 +1160,14 @@ a.nav-link-primary:hover {
   margin-bottom: 0.25rem;
 }
 
+.project-image-desktop {
+  display: none;
+}
+.project-image-mobile {
+  display: block;
+  border: 10px solid rgb(132, 0, 255);
+}
+
 /*
 
 ██████  ██       ██████   ██████      ██ ██████  ███████ ███████ ██    ██ ███    ███ ███████ 
@@ -1206,6 +1211,21 @@ a.nav-link-primary:hover {
      • CSS: styles/interactive-blobs.css
      • JS:  js/interactive-blobs.js
 ---------------------------------------------------------------- */
+
+.holding-page-wrapper {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--color-accent-primary);
+  margin: 0 auto;
+}
+.holding-link {
+  display: block;
+  width: 100%;
+}
 
 .holding-page-animation {
   width: 20rem;
@@ -1333,6 +1353,10 @@ to keep your styles reusable and consistent.
   }
   .holding-page-title {
     font-size: 2rem;
+  }
+
+  .holding-page-wrapper {
+    width: 100%;
   }
 
   h1 {
@@ -1607,6 +1631,14 @@ to keep your styles reusable and consistent.
 
   .work-details {
     width: 75%;
+  }
+
+  .project-image-desktop {
+    display: block;
+    border: 10px solid hotpink;
+  }
+  .project-image-mobile {
+    display: none;
   }
 }
 
