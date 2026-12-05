@@ -1,4 +1,4 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
 <!-- 
 
 By placing a properly formatted XML sitemap on your webserver, you help search engine crawlers (like Google) discover which pages exist, which pages have recently changed, and how to crawl your site efficiently.
@@ -42,9 +42,6 @@ For comprehensive SEO resources tailored for designers, including sitemap best p
 🔄 Remember: This is a REPLACE workflow, not an EDIT workflow!
 -->
 
-
-
-<?xml version="1.0" encoding="UTF-8"?>
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
