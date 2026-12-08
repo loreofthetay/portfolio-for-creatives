@@ -292,6 +292,9 @@ svg {
   padding: var(--padding-small); /* smaller, mobile-safe default */
 }
 
+.padding-text {
+  padding: 0.8rem 0rem;
+}
 /* ----------------------------- */
 /* 🧩 Flex Gap Utilities (Mobile First) */
 /* ----------------------------- */
@@ -1165,7 +1168,6 @@ a.nav-link-primary:hover {
 }
 .project-image-mobile {
   display: block;
-  border: 10px solid rgb(132, 0, 255);
 }
 
 /*
@@ -1364,7 +1366,7 @@ to keep your styles reusable and consistent.
   }
 
   h2 {
-    font-size: 1.5rem;
+    font-size: 2rem;
   }
 
   h3 {
@@ -1526,6 +1528,14 @@ to keep your styles reusable and consistent.
     gap: 2rem;
   }
 
+  .project-copy {
+    display: flex;
+    flex-direction: row;
+  }
+  .project-copy-section {
+    width: 50%;
+  }
+
   .project-aside {
     width: 35%;
     height: 80vh;
@@ -1552,7 +1562,7 @@ to keep your styles reusable and consistent.
   }
 
   .project-description {
-    width: 40%;
+    width: 85%;
     font-size: 1.1rem;
   }
 
@@ -1635,7 +1645,6 @@ to keep your styles reusable and consistent.
 
   .project-image-desktop {
     display: block;
-    border: 10px solid hotpink;
   }
   .project-image-mobile {
     display: none;
