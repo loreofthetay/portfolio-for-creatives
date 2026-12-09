@@ -102,12 +102,12 @@
   --h6-color: #bbdf10;
   /* Link States */
   --color-link: #bbdf10;
-  --color-link-hover: #ccff75;
+  --color-link-hover: #e6ffba;
   --color-link-visited: #bbdf10;
-  --color-bg-selection: #ccff75;
+  --color-bg-selection: #3f3f3f;
   /* Navigation */
   --color-nav-link: #bbdf10;
-  --color-nav-link-hover: #ccff75;
+  --color-nav-link-hover: #3f3f3f;
   --color-nav-arrow: #bbdf10;
   --color-nav-arrow-hover: #b9f157;
   --color-nav-arrow-stroke: #bbdf10;
@@ -459,10 +459,13 @@ sup {
 
 /* Large project title — appears on individual project pages */
 .project-title {
-  font-size: 1.7rem;
+  font-size: 2rem;
   font-family: var(--font-family-project-title);
   color: var(--color-text-project-title);
-  margin-bottom: 1rem;
+  margin-bottom: 2rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.8rem;
 }
 
 /* Project description text — pairs with the project title */
@@ -565,7 +568,7 @@ a.nav-link-primary {
   color: var(--color-nav-link);
 }
 a.nav-link-primary:hover {
-  color: var(--color-nav-link-hover);
+  color: var(--color-link-hover);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -678,12 +681,16 @@ a.nav-link-primary:hover {
 .wordmark {
   display: block;
   width: min(
-    100%,
+    50%,
     550px
   ); /* Full width up to 900px max; shrinks smoothly on mobile */
   aspect-ratio: 1405 / 235; /* Exact viewBox ratio from your SVG */
   height: auto;
   pointer-events: auto; /* Keeps your SVGator interactive JS clickable */
+}
+
+.header-title {
+  font-size: 0.8rem;
 }
 
 /* The iframe is absolutely positioned to fill the container */
@@ -805,7 +812,7 @@ a.nav-link-primary:hover {
 /* Work wrapper (takes up available space) */
 .main-work-section {
   display: flex;
-  padding: var(--padding-medium);
+  padding: var(--padding-small);
   flex-direction: column;
   justify-content: center;
   align-items: center;
@@ -1030,10 +1037,6 @@ a.nav-link-primary:hover {
 /* including the project image, description, sidebar, and navigation arrows.         */
 /* ---------------------------------------------------------------------------------- */
 
-.video {
-  margin: 0 0 2rem 0;
-}
-
 .small-video {
   width: 100%;
   height: auto;
@@ -1114,6 +1117,9 @@ a.nav-link-primary:hover {
 }
 /* Project details section */
 .project-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   width: 100%;
   padding: var(--padding-medium-mobile);
 }
@@ -1131,7 +1137,7 @@ a.nav-link-primary:hover {
 }
 
 .project-info {
-  padding: 2rem 4rem 5rem 4rem;
+  padding: 2rem 2rem 2.5rem 2rem;
 }
 
 .project-text {
@@ -1310,6 +1316,9 @@ to keep your styles reusable and consistent.
   /* Add page-specific layout or container styles here */
 }
 
+.medium-width {
+  width: 80%;
+}
 /*
 
 ███    ███ ███████ ██████  ██  █████       ██████  ██    ██ ███████ ██████  ██ ███████ ███████ 
@@ -1435,9 +1444,32 @@ to keep your styles reusable and consistent.
     padding-left: var(--padding-ultra);
     padding-right: var(--padding-ultra);
   }
+  .wordmark {
+    display: block;
+    width: min(
+      100%,
+      550px
+    ); /* Full width up to 900px max; shrinks smoothly on mobile */
+    aspect-ratio: 1405 / 235; /* Exact viewBox ratio from your SVG */
+    height: auto;
+    pointer-events: auto; /* Keeps your SVGator interactive JS clickable */
+  }
+
+  .header-title {
+    font-size: 1.5rem;
+  }
 
   .error-404 {
     font-size: 5rem;
+  }
+
+  .main-work-section {
+    display: flex;
+    padding: var(--padding-medium);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4vh;
   }
 
   /* Work Page Grid for Large Devices */
@@ -1487,6 +1519,9 @@ to keep your styles reusable and consistent.
   .project-wrapper,
   .work-sidebar-wrapper {
   }
+  .project-info {
+    padding: 3rem 4rem 5rem 4rem;
+  }
 
   /* Project Page Flex Direction on Large Devices */
 
@@ -1508,13 +1543,12 @@ to keep your styles reusable and consistent.
   }
   /* Sidebar on Large Devices */
 
-  .wordmark-group {
+  .largegroup {
     display: flex;
     flex-direction: column;
     justify-content: center;
     width: 100%;
     gap: 2rem;
-    padding: 2rem 0rem;
   }
   .wordmark-gif img {
     width: 100%;
@@ -1551,6 +1585,7 @@ to keep your styles reusable and consistent.
   }
 
   .project-details {
+    gap: 2rem;
     width: 100%;
     padding: var(--padding-medium);
   }
