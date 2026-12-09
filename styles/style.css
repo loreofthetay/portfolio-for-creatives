@@ -965,8 +965,7 @@ a.nav-link-primary:hover {
   font-style: italic;
 }
 .about-header-text {
-  text-transform: none;
-  font-size: 5rem;
+  font-size: 4rem;
   margin-bottom: 2rem;
 }
 .span {
