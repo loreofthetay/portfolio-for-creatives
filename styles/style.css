@@ -1041,6 +1041,13 @@ a.nav-link-primary:hover {
   height: auto;
 }
 
+.smallgroup {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 1rem;
+}
+
 .img {
   width: 100%;
   object-fit: cover;
